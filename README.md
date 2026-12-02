@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/xandoqa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Software+Developer+%7C+TypeScript+%26+Python;Game+Developer+in+the+making+%F0%9F%8E%AE;Software+Engineering+Student+%40+UCB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+TypeScript+%26+Python;Game+Developer+in+Godot+%26+C%23+%F0%9F%8E%AE;Graphic+Designer+%26+Concept+Artist+%F0%9F%8E%A8" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@ I'm a **Software Engineering graduate from UCB** (Catholic University of Brasíl
 
 - 🟦 **Focus:** software development with **TypeScript** and **Python**, my two main languages, writing clean, maintainable code across the stack
 - ☕ **Also working with:** **Java** for object-oriented and backend development
-- 🎮 **Game dev:** building games and gameplay systems with **C++** and **C#**
+- 🎮 **Game dev:** building games and gameplay systems with **C++**, **C#** and **Godot**
 - 🎨 **Design background:** graduated in **Graphic Design**, so I bring an eye for visual identity, layout, typography and user experience to games, software and websites
 - 🏗️ **Experience:** building full-stack apps with React, Node/Express, Django and PostgreSQL, from architecture to delivery
 - 🤝 **Open to:** junior developer roles and game jams
@@ -81,12 +81,8 @@ I'm a **Software Engineering graduate from UCB** (Catholic University of Brasíl
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=xandoqa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xandoqa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=xandoqa&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xandoqa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=xandoqa&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
