@@ -7,7 +7,7 @@
 </p>
  
 <p align="center">
-  <a href="https://www.linkedin.com/in/alexandre-rodrigues-665a07273/">
+  <a href="https://linkedin.com/in/alexandre-rodrigues-costa-665a07273">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:xande.rodriguez.professional2003@gmail.com">
