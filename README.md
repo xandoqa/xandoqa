@@ -7,7 +7,7 @@
 </p>
  
 <p align="center">
-  <a href="https://linkedin.com/in/alexandre-rodrigues-costa-665a07273">
+  <a href="https://www.linkedin.com/in/alexandre-rodrigues-665a07273/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:xande.rodriguez.professional2003@gmail.com">
@@ -63,6 +63,12 @@ I'm a **Software Engineering graduate from UCB** (Catholic University of Brasíl
   <img src="https://skillicons.dev/icons?i=django,flask,postgres,docker,git,github,linux&theme=dark" alt="Backend and tools" />
 </p>
  
+**Networking**
+ 
+<p>
+  <img src="https://cdn.simpleicons.org/cisco" height="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" />
+</p>
+ 
 ---
  
 ## 🚀 Featured Projects
@@ -91,4 +97,3 @@ I'm a **Software Engineering graduate from UCB** (Catholic University of Brasíl
   <i>"Always looking for new challenges to improve my skills and build meaningful solutions."</i><br><br>
   ⭐ Thanks for visiting! Feel free to reach out.
 </p>
- 
